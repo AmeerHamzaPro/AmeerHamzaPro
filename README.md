@@ -13,7 +13,7 @@
  - 🤖 Pioneer in **AI-augmented engineering workflows**: establishing deterministic agentic validation gates, automated TDD pipelines, and living architecture artifacts.
  - 📋 Contract-first governance in **Confluence & Jira**: standardizing client-server API envelopes (`BaseApiResponse`) and dynamic microservice routing.
  - 🎓 **BS in Computer Science** from GCUF (2016–2020, **CGPA: 3.66 / 4.00**) & **Meta Certified** in Jetpack Compose UI and Advanced Kotlin.
- - 📍 Based in **Riyadh, Saudi Arabia** • **Transferable Iqama** (Immediately Available for On-Site, Hybrid & Global Remote).
+ - 📍 Based in **Riyadh, Saudi Arabia**.
 </p>
 
 <br />
