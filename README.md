@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Ameer Hamza 👋</h1>
-<h3 align="center" >Sr. Android Developer | Kotlin | Java | Jetpack Compose | KMM </h3> 
+<h3 align="center" >Lead Android Engineer | Mobile App Lead (Android & iOS) | Kotlin & Jetpack Compose | Systems Security • E-Commerce & FinTech | 10M+ Downloads | AI-Augmented Engineering </h3> 
 <br />
 
 ## 🧑‍💻 About Me:
